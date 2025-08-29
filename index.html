@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Coffee Corner</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      background: #f9f9f9;
+      color: #333;
+    }
+
+    header {
+      background: #6f4e37;
+      color: white;
+      padding: 15px;
+      text-align: center;
+      position: sticky;
+      top: 0;
+    }
+
+    nav { margin-top: 10px; }
+    nav a {
+      color: white;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    nav a:hover { text-decoration: underline; }
+
+    section {
+      padding: 40px 20px;
+      min-height: 80vh;
+    }
+
+    h2 { color: #6f4e37; margin-bottom: 15px; }
+
+    ul { list-style: none; padding: 0; }
+    ul li {
+      padding: 10px;
+      margin: 5px 0;
+      background: #f1f1f1;
+      border-radius: 5px;
+    }
+
+    form input, form textarea, form button {
+      width: 100%;
+      max-width: 400px;
+      padding: 10px;
+      margin-bottom: 10px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+    }
+
+    form button {
+      background: #6f4e37;
+      color: white;
+      border: none;
+      cursor: pointer;
+    }
+    form button:hover { background: #4b3224; }
+
+    footer {
+      background: #333;
+      color: white;
+      text-align: center;
+      padding: 10px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Coffee Corner</h1>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#menu">Menu</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- Home Section -->
+  <section id="home">
+    <h2>Welcome to Coffee Corner</h2>
+    <p>Your cozy spot for freshly brewed coffee and warm conversations.</p>
+  </section>
+
+  <!-- Menu Section -->
+  <section id="menu">
+    <h2>Our Menu</h2>
+    <ul>
+      <li>Espresso - $3</li>
+      <li>Cappuccino - $4</li>
+      <li>Latte - $4.50</li>
+      <li>Green Tea - $2.50</li>
+      <li>Chocolate Muffin - $2</li>
+      <li>Croissant - $2.50</li>
+    </ul>
+  </section>
+
+  <!-- About Section -->
+  <section id="about">
+    <h2>About Us</h2>
+    <p>Founded in 2020, Coffee Corner is more than just a café. We believe in creating a welcoming space where people can enjoy freshly brewed coffee, homemade pastries, and good company.</p>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <p>Email: hello@coffeecorner.com</p>
+    <p>Phone: +123 456 7890</p>
+    <form>
+      <label for="name">Name:</label><br>
+      <input type="text" id="name" name="name"><br><br>
+      
+      <label for="message">Message:</label><br>
+      <textarea id="message" rows="5"></textarea><br><br>
+      
+      <button type="submit">Send</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>© 2025 Coffee Corner | All Rights Reserved</p>
+  </footer>
+</body>
+</html>
